@@ -1,0 +1,28 @@
+# Derlenmiş dosyalar
+*.o
+*.out
+*.exe
+skippity
+tetris
+
+# Oyun kayıt dosyaları
+*.sav
+*.dat
+
+# IDE/Editor dosyaları
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS dosyaları
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Debug dosyaları
+*.dSYM/
+*.su
+*.idb
+*.pdb
